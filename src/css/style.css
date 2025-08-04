@@ -1,0 +1,19 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#board {
+    display: grid;
+    gap: 10px; 
+}
+
+.cell{
+    background-color:   rgba(0, 0, 255, 0.315);
+}
+
+.pic-moving {
+    display: block;
+}
