@@ -1,0 +1,1 @@
+body{align-items:center;display:flex;height:100vh;justify-content:center}#board{display:grid;gap:10px}.cell{background-color:rgba(0,0,255,.315)}.pic-moving{display:block}
